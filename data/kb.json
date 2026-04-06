@@ -1,0 +1,91 @@
+[
+  {
+    "id": "KB001",
+    "category": "Network",
+    "title": "Cannot connect to WiFi",
+    "keywords": ["wifi", "internet", "network", "no connection", "disconnected"],
+    "steps": [
+      "Check if WiFi is enabled on your device (look for the WiFi toggle in settings).",
+      "Forget the network and reconnect — go to WiFi settings, select the network, click Forget, then reconnect.",
+      "Restart your router by unplugging it for 30 seconds and plugging back in.",
+      "Check if other devices can connect to the same network to isolate the issue.",
+      "Disable VPN if active — VPN can block network access.",
+      "Run network diagnostics: on Windows run 'netsh winsock reset' in CMD as admin, restart."
+    ],
+    "escalate_if": "Issue persists after all steps or affects multiple users on the same network."
+  },
+  {
+    "id": "KB002",
+    "category": "Account",
+    "title": "Cannot login / forgot password",
+    "keywords": ["login", "password", "locked", "account", "forgot", "reset", "credentials"],
+    "steps": [
+      "Go to the login page and click 'Forgot Password'.",
+      "Enter your corporate email and check your inbox for a reset link.",
+      "If no email received, check your spam/junk folder.",
+      "Ensure Caps Lock is off when entering your password.",
+      "If your account is locked after multiple failed attempts, wait 15 minutes and try again.",
+      "Clear browser cache and cookies, then retry login."
+    ],
+    "escalate_if": "Account is disabled by admin, reset email not received after 15 minutes, or SSO login fails."
+  },
+  {
+    "id": "KB003",
+    "category": "Hardware",
+    "title": "Laptop not turning on",
+    "keywords": ["laptop", "not turning on", "black screen", "won't start", "dead", "power"],
+    "steps": [
+      "Hold the power button for 10 seconds to force shutdown, then press again to restart.",
+      "Connect the charger and wait 5 minutes — battery may be completely drained.",
+      "Remove external devices (USB, monitor, docking station) and try powering on.",
+      "Check if the charging LED is lit — if not, try a different charger or power outlet.",
+      "Perform a hard reset: remove battery (if removable), hold power for 30 seconds, reinsert battery and restart."
+    ],
+    "escalate_if": "No response after all steps, burning smell, or physical damage visible."
+  },
+  {
+    "id": "KB004",
+    "category": "Software",
+    "title": "Application keeps crashing",
+    "keywords": ["crash", "app", "software", "freezing", "not responding", "closes", "error"],
+    "steps": [
+      "Close the application completely and reopen it.",
+      "Restart your computer — clears memory and background processes.",
+      "Check for application updates and install the latest version.",
+      "Clear application cache: go to App Settings → Storage → Clear Cache.",
+      "Uninstall and reinstall the application.",
+      "Check if the issue occurs with a specific file — try opening a different file."
+    ],
+    "escalate_if": "Application crashes on a specific corporate tool affecting work, or crash happens immediately after reinstall."
+  },
+  {
+    "id": "KB005",
+    "category": "Email",
+    "title": "Outlook not sending or receiving emails",
+    "keywords": ["email", "outlook", "mail", "not sending", "not receiving", "stuck", "sync"],
+    "steps": [
+      "Check your internet connection first.",
+      "Look at the bottom of Outlook — if it says 'Disconnected' or 'Working Offline', click it to reconnect.",
+      "Go to Send/Receive tab and click 'Send/Receive All Folders'.",
+      "Restart Outlook completely.",
+      "Check if your mailbox is full — delete or archive old emails.",
+      "Remove and re-add your email account in Outlook settings."
+    ],
+    "escalate_if": "Emails stuck in outbox for over 1 hour, or account says authentication failed."
+  },
+  {
+    "id": "KB006",
+    "category": "Printer",
+    "title": "Printer not working or offline",
+    "keywords": ["printer", "print", "offline", "not printing", "stuck", "queue"],
+    "steps": [
+      "Check if the printer is powered on and connected to the network.",
+      "On your PC go to Devices → Printers, right-click your printer and select 'See what's printing'.",
+      "Cancel all pending print jobs and try again.",
+      "Set the printer as default: right-click → Set as default printer.",
+      "Restart the print spooler: open Services, find 'Print Spooler', right-click → Restart.",
+      "Reinstall the printer driver from the manufacturer's website."
+    ],
+    "escalate_if": "Printer shows offline even after restart, or hardware error light is on."
+  }
+]

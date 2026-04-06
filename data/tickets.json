@@ -1,0 +1,24 @@
+[
+  {
+    "ticket_id": "TKT-1001",
+    "title": "IT Issue - Raised via Service Desk Agent",
+    "description": "e? no Next step: Check if your Outlook is synced with the server. To do this, go to the Outlook settings, click on \"Update & Security\", and then click on \"Sync\" to manually sync your emails.\n\nDid that resolve your issue? no Next step: Clear the Outlook cache. To do this, go to File > Options > Advanced, and then click on \"AutoComplete\" and select \"Empty AutoComplete list\". Also, delete any outdated or duplicate profiles.\n\nDid that resolve your issue? no, nothing is working, please raise a ticket",
+    "priority": "Medium",
+    "category": "General",
+    "user_name": "Alex",
+    "user_email": "ashish@company.com",
+    "status": "Open",
+    "created_at": "2026-04-04T05:08:01.807Z"
+  },
+  {
+    "ticket_id": "TKT-1002",
+    "title": "IT Issue - Raised via Service Desk Agent",
+    "description": "reating the ticket. Hi I'm Ashish, ashish@company.com. My wifi is not working and outlook is also stuck Hi Ashish, thanks for providing your email. I'd like to focus on one issue at a time. Let's start with the WiFi issue. To troubleshoot, can you please check if WiFi is enabled on your device? Look for the WiFi toggle in your settings and ensure it's turned on.\n\nDid that resolve your issue? Hi I'm Ashish, ashish@company.com. Just raise a ticket for my printer issue, I don't want to troubleshoot",
+    "priority": "Medium",
+    "category": "General",
+    "user_name": "Alex",
+    "user_email": "ashish@company.com",
+    "status": "Open",
+    "created_at": "2026-04-04T05:25:09.330Z"
+  }
+]
